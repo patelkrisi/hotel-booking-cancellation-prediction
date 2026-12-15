@@ -26,7 +26,7 @@ The data is the Hotel Booking Demand dataset: 119,390 bookings from two hotels i
 
 Source: Antonio, N., de Almeida, A. and Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief*, 22, 41–49. https://doi.org/10.1016/j.dib.2018.11.126. Published under the CC BY 4.0 licence. I used the copy shared by the TidyTuesday project.
 
-The data file is not stored in this repository. The command to download it is under "Run it yourself" below.
+The data file is not stored in this repository. It can be downloaded from https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-02-11/hotels.csv and saved as `data/hotel_bookings.csv`.
 
 ## Cleaning
 
