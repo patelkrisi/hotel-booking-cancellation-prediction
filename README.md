@@ -19,6 +19,7 @@ Enter a booking's details and the app shows the chance that it will be cancelled
 | `app.py` | The web app |
 | `models/cancellation_model.joblib` | The trained model the app uses |
 | `requirements.txt` | Libraries the app needs |
+| `Hotel-Cancellation-Report.pdf` | The full written report |
 
 ## The data
 
